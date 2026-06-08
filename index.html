@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>数据分析技术 - Python学习平台 | 邝启竣</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <span class="logo-icon">📊</span>
+            <span class="logo-text">数据分析技术 - Python学习</span>
+        </div>
+        <nav class="nav">
+            <a href="#home" class="nav-link active">首页</a>
+            <a href="#exercises" class="nav-link">练习项目</a>
+            <a href="#resources" class="nav-link">学习资源</a>
+            <a href="#progress" class="nav-link">学习进度</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>数据分析技术<br>Python学习平台</h1>
+                <p>邝启竣同学专属 - 大二数据分析技术课程<br>通过10个精心设计的项目，掌握Python数据分析基础</p>
+                <a href="#exercises" class="cta-button">开始学习</a>
+            </div>
+            <div class="hero-visual">
+                <div class="code-snippet">
+                    <span class="keyword">import</span> <span class="function">pandas</span> <span class="keyword">as</span> <span class="param">pd</span><br>
+                    <span class="keyword">import</span> <span class="function">numpy</span> <span class="keyword">as</span> <span class="param">np</span><br>
+                    <span class="keyword">print</span><span class="paren">(</span><span class="string">"数据科学，从这里开始！"</span><span class="paren">)</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="resources" class="resources-section">
+            <h2 class="section-title">学习资源</h2>
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <div class="resource-icon">📚</div>
+                    <h3>Python基础教程</h3>
+                    <ul class="resource-links">
+                        <li><a href="https://www.runoob.com/python3/" target="_blank">菜鸟教程 - Python3</a></li>
+                        <li><a href="https://www.liaoxuefeng.com/wiki/1016959663602400" target="_blank">廖雪峰的Python教程</a></li>
+                        <li><a href="https://docs.python.org/zh-cn/3/" target="_blank">Python官方文档</a></li>
+                    </ul>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-icon">🐼</div>
+                    <h3>数据分析库</h3>
+                    <ul class="resource-links">
+                        <li><a href="https://pandas.pydata.org/docs/" target="_blank">Pandas官方文档</a></li>
+                        <li><a href="https://numpy.org/doc/" target="_blank">NumPy官方文档</a></li>
+                        <li><a href="https://matplotlib.org/stable/contents.html" target="_blank">Matplotlib文档</a></li>
+                    </ul>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-icon">🎯</div>
+                    <h3>实战项目</h3>
+                    <ul class="resource-links">
+                        <li><a href="https://www.kaggle.com/" target="_blank">Kaggle数据集</a></li>
+                        <li><a href="https://github.com/awesome-data-analysis/awesome-data-analysis" target="_blank">Awesome Data Analysis</a></li>
+                        <li><a href="https://towardsdatascience.com/" target="_blank">Towards Data Science</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="exercises" class="exercises-section">
+            <h2 class="section-title">10个基础项目</h2>
+            <div class="exercises-grid" id="exercises-grid">
+            </div>
+        </section>
+
+        <section id="practice-area" class="practice-section hidden">
+            <div class="practice-header">
+                <h2 id="exercise-title">练习项目</h2>
+                <button id="back-button" class="back-button">← 返回列表</button>
+            </div>
+            <div class="practice-content">
+                <div class="exercise-info">
+                    <div class="difficulty" id="difficulty">难度: 入门</div>
+                    <div class="exercise-description" id="exercise-description"></div>
+                    <div class="learning-resources" id="learning-resources"></div>
+                    <div class="exercise-tips" id="exercise-tips"></div>
+                </div>
+                <div class="editor-container">
+                    <div class="tabs">
+                        <button class="tab active" data-tab="code">实操代码</button>
+                        <button class="tab" data-tab="example">示例代码</button>
+                    </div>
+                    <div class="tab-content active" id="code-tab">
+                        <div class="editor-header">
+                            <span class="editor-title">代码编辑器</span>
+                            <div class="editor-actions">
+                                <button id="reset-button" class="action-btn">重置</button>
+                                <button id="run-button" class="action-btn run-btn">运行代码</button>
+                            </div>
+                        </div>
+                        <textarea id="code-editor" spellcheck="false"></textarea>
+                        <div class="output-container">
+                            <div class="output-header">
+                                <span class="output-title">输出结果</span>
+                            </div>
+                            <pre id="output"></pre>
+                        </div>
+                        <div class="test-results" id="test-results"></div>
+                    </div>
+                    <div class="tab-content" id="example-tab">
+                        <div class="example-header">
+                            <span class="editor-title">示例代码</span>
+                        </div>
+                        <pre id="example-code"></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="progress" class="progress-section">
+            <h2 class="section-title">学习进度</h2>
+            <div class="progress-stats">
+                <div class="stat-card">
+                    <div class="stat-number" id="completed-count">0</div>
+                    <div class="stat-label">已完成</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="total-count">10</div>
+                    <div class="stat-label">总练习</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="progress-percent">0%</div>
+                    <div class="stat-label">完成进度</div>
+                </div>
+            </div>
+            <div class="progress-bar-container">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+            </div>
+            <div class="progress-list" id="progress-list"></div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2024 数据分析技术课程 - Python学习平台 | 邝启竣 大二专属</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
